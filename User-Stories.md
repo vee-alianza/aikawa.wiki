@@ -50,7 +50,7 @@ As an unregistered and unauthorized user, I would like to log into the site as a
 Acceptance Criteria:
 * I can click on a Demo User button to access the site, like a normal user, without having to enter any credentials 
 
-# Order
+# Orders
 As a logged in user, I want to be able to:
 
 - C - I want to be able to create an order for a product
