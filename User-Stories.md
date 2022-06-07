@@ -78,8 +78,8 @@ Acceptance Criteria:
 * If the keywords match the user’s search they will be redirected to a page that has a list of products under the matched keyword
 * By clicking on the product image the user will be redirected to the product's page
 
-### Order List 
 
 ### Bonus Features
+* Order List
 * Favorites / Likes
 * Collections
