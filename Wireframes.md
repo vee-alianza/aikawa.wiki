@@ -13,5 +13,5 @@ The site is inspired by [Ikea](https://www.ikea.com/).
 ### Search
 ![image](https://user-images.githubusercontent.com/92604480/172460548-508fb83c-ad16-4827-9781-35c8684c6892.png)
 
-### Order List
+### Shopping Cart
 ![image](https://user-images.githubusercontent.com/92604480/172460835-e75fa303-3034-4e0f-bc49-1aa85809bb22.png)
