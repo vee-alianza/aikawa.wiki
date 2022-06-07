@@ -33,7 +33,6 @@ Acceptance Criteria:
 * Once the User has entered a valid email, password and has clicked on the ```Log In``` button, the user is redirected to the homepage, which displays a list of products 
 * The user can visually identify that they have been logged in by having their username displayed in the navigation bar 
 
-
 ### Log Out
 As a logged in user, I want to easily find the logout button on the navigation bar and readily click the logout button 
 * so that I can keep my information secured
@@ -51,7 +50,7 @@ As an unregistered and unauthorized user, I would like log into the site as demo
 Acceptance Criteria:
 * I can click on a Demo User button to access the site, like a normal user, without having to enter any credentials 
 
-### Order
+#Order
 As a logged in user, I want to be able to:
 
 - C - I want to be able to create an order of a product
@@ -59,14 +58,14 @@ As a logged in user, I want to be able to:
 - U - I want to be able to update an order product
 - D - I want to be able to delete an order of a product
 
-### Reviews
+# Reviews
 
 - C - I want to be able to post a review on a product
 - R - I want to be able to view a review of a product
 - U - I want to be able to update a review of a product
 - D - I want to be able to delete a review of a product
 
-### Search
+# Search
 As a logged in _or_ unregistered user, I want to be able to search the CAPSTONE site to find a product
 * so I can find a particular product using keywords 
 
@@ -79,7 +78,7 @@ Acceptance Criteria:
 * By clicking on the product image the user will be redirected to the product's page
 
 
-### Bonus Features
+# Bonus Features
 * Order List
 * Favorites / Likes
 * Collections
