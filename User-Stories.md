@@ -77,6 +77,13 @@ Acceptance Criteria:
 * If the keywords match the user’s search they will be redirected to a page that has a list of products under the matched keyword
 * By clicking on the product image the user will be redirected to the product's page
 
+* Order History
+As a logged in User, I want to be able to navigate to a an Order History page
+* so I can view a list of all previous orders that have been purchased
+
+Acceptance Criteria:
+* There is a nav link on the nav bar that will redirect the user to the Order History page
+
 
 # Bonus Features
 * Order List
