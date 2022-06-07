@@ -81,4 +81,4 @@ Acceptance Criteria:
 # Bonus Features
 * Order List
 * Favorites / Likes
-* Collections
+* Categories
