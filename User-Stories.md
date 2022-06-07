@@ -44,8 +44,8 @@ Acceptance Criteria:
 * Once the user has been logged out, the user will be redirected to the splash page
 
 ### Demo User
-As an unregistered and unauthorized user, I would like log into the site as demo user 
-* so that I can see what the site is like as registered user without having to make an account
+As an unregistered and unauthorized user, I would like to log into the site as a demo user 
+* so that I can see what the site is like as a registered user without having to make an account
 
 Acceptance Criteria:
 * I can click on a Demo User button to access the site, like a normal user, without having to enter any credentials 
