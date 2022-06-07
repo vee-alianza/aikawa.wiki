@@ -50,10 +50,10 @@ As an unregistered and unauthorized user, I would like log into the site as demo
 Acceptance Criteria:
 * I can click on a Demo User button to access the site, like a normal user, without having to enter any credentials 
 
-#Order
+# Order
 As a logged in user, I want to be able to:
 
-- C - I want to be able to create an order of a product
+- C - I want to be able to create an order for a product
 - R - I want to be able to view an order of product
 - U - I want to be able to update an order product
 - D - I want to be able to delete an order of a product
