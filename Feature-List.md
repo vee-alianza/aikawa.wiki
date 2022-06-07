@@ -18,7 +18,7 @@
 * Logged out Users will not be able to edit/delete reviews on a product.
 
 ## Search
-* Logged in users can search and view a product
+* Logged in users can search and view a product.
 
-## Order List
-* Logged in Users can view a list of previous orders.
+## Order History
+* Logged in Users can view a list of previous orders that have been purchased
