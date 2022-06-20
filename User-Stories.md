@@ -6,7 +6,7 @@ As an unregistered user, I want to be able to see the ```Sign up``` button, ```L
 
 ### Sign Up
 As an unregistered and unauthorized user, I want to be able to create an account 
-* so I can use the **CAPSTONE** website
+* so I can use the Aikawa website
 
 Acceptance Criteria:
 * A ```Sign Up``` button appears in the navigation bar (only when not already logged in)
@@ -22,7 +22,7 @@ Acceptance Criteria:
 
 ### Log In 
 As a user, I want to login with my previously created account 
-* so I can access the features of the **CAPSTONE** website
+* so I can access the features of the Aikawa website
 
 Acceptance Criteria:
 * There should be a ```Log-In``` button accessible on the page for users to log-in
@@ -51,7 +51,7 @@ Acceptance Criteria:
 * I can click on a Demo User button to access the site, like a normal user, without having to enter any credentials 
 
 # Orders
-As a logged in user, I want to be able to:
+As a logged in user:
 
 - C - I want to be able to create an order for a product
 - R - I want to be able to view an order of product
@@ -65,8 +65,17 @@ As a logged in user, I want to be able to:
 - U - I want to be able to update a review of a product
 - D - I want to be able to delete a review of a product
 
+
+# Order History
+As a logged in User, I want to be able to navigate to the Order History page
+* so I can view a list of all previous orders that have been purchased
+
+Acceptance Criteria:
+* There is a nav link on the nav bar that will redirect the user to the Order History page
+
+<!---
 # Search
-As a logged in _or_ unregistered user, I want to be able to search the CAPSTONE site to find a product
+As a logged in _or_ unregistered user, I want to be able to search the Aikawa site to find a product
 * so I can find a particular product using keywords 
 
 Acceptance Criteria:
@@ -76,15 +85,9 @@ Acceptance Criteria:
 * If no matching terms are found a message will be displayed notifying the user that no pages matching the keyword searched was found
 * If the keywords match the user’s search they will be redirected to a page that has a list of products under the matched keyword
 * By clicking on the product image the user will be redirected to the product's page
-
-# Order History
-As a logged in User, I want to be able to navigate to the Order History page
-* so I can view a list of all previous orders that have been purchased
-
-Acceptance Criteria:
-* There is a nav link on the nav bar that will redirect the user to the Order History page
-
+-->
 
 # Bonus Features
 * Favorites / Likes
 * Categories
+* Search
